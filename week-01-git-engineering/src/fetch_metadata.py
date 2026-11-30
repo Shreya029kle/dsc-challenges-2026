@@ -1,7 +1,6 @@
 """
 fetch_metadata.py — System & Environment Diagnostic Script
 Data Science Club (DSC KLE) — Sprint Challenge Week 1
-
 Instructions for Recruits:
 1. Fill in your personal student metadata variables below.
 2. Complete the collect_environment_metadata() function.
@@ -17,10 +16,10 @@ import json
 # ==============================================================================
 # RECRUIT METADATA (Fill these in with your real details)
 # ==============================================================================
-STUDENT_USN = "01FEXXXXXXXX"        # e.g., "01FE25BCS122"
-STUDENT_NAME = "Your Full Name"     # e.g., "Ajay Mallappa"
+STUDENT_USN = "01FE26BCS029"        # e.g., "01FE25BCS122"
+STUDENT_NAME = "Shreya S Angadi"     # e.g., "Ajay Mallappa"
 BRANCH = "CSE"                      # e.g., "CSE", "AI/DS", "ECE"
-TRACK = "CREDIT_TRACK_YEAR2"        # "CREDIT_TRACK_YEAR2" or "GROWTH_TRACK_YEAR1"
+TRACK = "GROWTH_TRACK_YEAR1"        # "CREDIT_TRACK_YEAR2" or "GROWTH_TRACK_YEAR1"
 
 
 def collect_environment_metadata() -> dict:
